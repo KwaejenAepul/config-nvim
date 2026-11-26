@@ -27,7 +27,7 @@ require("tokyonight").setup({
     floats = "transparent",
   },
 })
-vim.cmd[[colorscheme tokyonight-night]]
+vim.cmd[[colorscheme tokyonight-storm]]
 require("mini.statusline").setup {}
 --Godot stuff
 local gdproject = io.open(vim.fn.getcwd()..'/project.godot', 'r')
