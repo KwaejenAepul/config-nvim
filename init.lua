@@ -377,7 +377,7 @@ vim.keymap.set("n","<leader>cr", vim.lsp.buf.rename, {desc ='[R]e[n]ame'})
 --  other snack bindings
 vim.keymap.set("n", "<leader>sm", function() Snacks.picker.man() end, {desc = "man pages"})
 -- Terminal
-vim.keymap.set("n","<F12>", function() Snacks.terminal.toggle() end, {desc = "toggle terminal"})
+vim.keymap.set("n","<leader>ot", function() Snacks.terminal.toggle() end, {desc = "toggle terminal"})
 
 -- move line or selection
 vim.keymap.set("n", "<A-j>", ":m .+1<CR>==", { desc = "Move line down" })
