@@ -276,13 +276,22 @@ vim.api.nvim_create_autocmd('FileType', {
 
 require('snacks').setup({
     image = {enable = true},
-    picker = {},
+    picker = {
+      sources = {
+        files = {hidden= true},
+        grep = {hidden= true},
+    }
+  },
     explorer = {},
     indent = {},
     lazygit = {},
     terminal = {}
 })
-require("oil").setup()
+require("oil").setup({
+  view_options = {
+    show_hidden = true,
+  }
+})
 require("nvim-autopairs").setup{}
 
 --options
